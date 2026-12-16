@@ -1,37 +1,48 @@
-# Self-Driving-Car---Revision
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Self-Driving Car Revision: Questions to answer before an autonomy interview"></p>
 
-### Particle Filter Localization:
-* How do we resample in particle filter?
-* How does sensor fusion come in  place for localization.?
-* Is resampling probabilistic or determistic 
+The questions I used to revise vehicle localisation. Each one is short to ask and takes real understanding to answer, so they work well as a self-test.
 
-### GNSS Localization:
-How does a GPS work
-* GPS
-* GPS + RTK
-* GPS + IMU
+```mermaid
+mindmap
+  root((Localisation))
+    Particle filter
+      Resampling
+      Where sensor fusion fits
+    GNSS
+      GPS
+      GPS + RTK
+      GPS + IMU
+    Lidar
+      Sparse: landmarks
+      Dense: ICP
+      Dense: NDT
+```
 
-1. How do you calculate or translate the timestamp fronm the satellite in order to obtain time stamped sensor readings?
-2. Triangulation theory of mapping using GPS
-3. GPS accuracy < single digit number.
-4. RTK and its Principle.
-5. Limitations of RTK.
+### Particle filter localisation
 
-### Lidar Based Localization:
-1. Sparse
-  * Landmarks
-2. Dense
-  * ICP
-  * NDT
-  
-#### Sparse:
- * Create landmarks by clustering the point cloud. 
- * What would we want identify and classify surroundings as stationary and objects that are in  motion? 
- * False positives and false negatives in clustering.
- 
- #### Dense:
- * Probabilistic approach without clustering and landmark generation.
- * Match point to point
- * ICP involves rotation and translation olf the points that match with the reference point, which would have a function..
- * NDT <----- Normalized distributed translation.
- * A boxhole
+- How do we resample in a particle filter?
+- Where does sensor fusion come into localisation?
+- Is resampling probabilistic or deterministic?
+
+### GNSS localisation
+
+How a GPS works, and what RTK and an IMU add to it.
+
+1. How do you translate a satellite timestamp so that sensor readings are time-stamped correctly?
+2. How does triangulation give a position fix?
+3. What accuracy can plain GPS reach, and why only single-digit metres?
+4. What is RTK and how does it reach centimetres?
+5. Where does RTK stop working?
+
+### Lidar localisation
+
+1. **Sparse:** build landmarks by clustering the point cloud, then match landmarks to the map.
+2. **Dense:** match the whole scan to the map, with ICP or NDT.
+
+### Where to see these in code
+
+[Particle Filter](https://github.com/sharathsrini/Particle-Filter) · [Kalman Filter for Sensor Fusion](https://github.com/sharathsrini/Kalman-Filter-for-Sensor-Fusion) · [GPS to Local Coordinates](https://github.com/sharathsrini/GPS_to_Local_Coordinates)
+
+---
+
+<sub>By <a href="https://github.com/sharathsrini">Sharath Srinivasan</a> · more work at <a href="https://sharathsrini.github.io">sharathsrini.github.io</a></sub>
