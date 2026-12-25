@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Self-Driving Car Revision: Questions to answer before an autonomy interview"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. The work continues in [Where am I?, a page about localisation you can play with](https://sharathsrini.github.io/lost/).*
+
 The questions I used to revise vehicle localisation. Each one is short to ask and takes real understanding to answer, so they work well as a self-test.
 
 ```mermaid
